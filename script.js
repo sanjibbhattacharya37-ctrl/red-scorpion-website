@@ -7,7 +7,7 @@
       filmsKicker:"RED SCORPION FILMS",filmEyebrow:"FEATURE FILM • IN PRODUCTION",filmDescription:"A mysterious palace. Fourteen lamps. A love story caught between the living and the unseen. An atmospheric Hindi feature blending horror, romance, comedy, mystery, science fiction and suspense.",filmStatus:"Currently in production",
       musicKicker:"RED SCORPION MUSIC",musicEyebrow:"ORIGINAL MUSIC • OUT NOW",musicDescription:"A heartfelt song about the voice that stays with us, even after everything changes. Listen to the released track on YouTube Music.",listen:"Listen on YouTube Music",
       creativeKicker:"THE CREATIVE SPACE",creativeTitle:"Beyond the<br>frame.",creativeText:"Exploring new visual languages through imagination, technology and the art of making.",visualWorlds:"Visual storytelling",visualText:"Atmosphere, worlds and cinematic imagery.",motion:"Motion & video",motionText:"Short-form films, music visuals and experiments.",concept:"Creative concepts",conceptText:"Ideas shaped into distinctive experiences.",
-      contactEyebrow:"HAVE A STORY TO TELL?",contactTitle:"Let's create<br>something unforgettable.",contactNote:"For collaborations, music and film enquiries.",footerLine:"Independent stories. Lasting impressions.",rights:"ALL RIGHTS RESERVED."
+      contactEyebrow:"HAVE A STORY TO TELL?",contactTitle:"Let's create<br>something unforgettable.",contactNote:"For collaborations, music and film enquiries.",footerLine:"Independent stories. Lasting impressions.",socialMusic:"YouTube Music",socialOfficial:"YouTube Official",socialWhatsApp:"WhatsApp Channel",rights:"ALL RIGHTS RESERVED."
     },
     bn: {
       skip:"মূল বিষয়ে যান",navHome:"হোম",navAbout:"আমাদের কথা",navFilms:"চলচ্চিত্র",navMusic:"সংগীত",navCreative:"সৃজনশীল কাজ",navContact:"যোগাযোগ",
@@ -16,7 +16,7 @@
       filmsKicker:"RED SCORPION FILMS",filmEyebrow:"ফিচার ফিল্ম • নির্মাণাধীন",filmDescription:"এক রহস্যময় রাজপ্রাসাদ। চৌদ্দটি প্রদীপ। জীবিত ও অদৃশ্য জগতের মাঝখানে আটকে পড়া এক প্রেমের গল্প। হরর, রোমান্স, কমেডি, রহস্য, সায়েন্স ফিকশন ও সাসপেন্সের মিশেলে একটি হিন্দি চলচ্চিত্র।",filmStatus:"বর্তমানে নির্মাণাধীন",
       musicKicker:"RED SCORPION MUSIC",musicEyebrow:"মৌলিক সংগীত • প্রকাশিত",musicDescription:"সবকিছু বদলে যাওয়ার পরেও যে কণ্ঠ হৃদয়ে থেকে যায়, তাকে ঘিরে এক আবেগঘন গান। YouTube Music-এ প্রকাশিত গানটি শুনুন।",listen:"YouTube Music-এ শুনুন",
       creativeKicker:"সৃজনশীল পরিসর",creativeTitle:"ফ্রেমের<br>বাইরেও।",creativeText:"কল্পনা, প্রযুক্তি এবং নির্মাণশিল্পের মাধ্যমে নতুন ভিজ্যুয়াল ভাষার অনুসন্ধান।",visualWorlds:"ভিজ্যুয়াল গল্প বলা",visualText:"আবহ, জগৎ এবং সিনেম্যাটিক দৃশ্যকল্প।",motion:"মোশন ও ভিডিও",motionText:"স্বল্পদৈর্ঘ্য চলচ্চিত্র, মিউজিক ভিজ্যুয়াল ও পরীক্ষা-নিরীক্ষা।",concept:"সৃজনশীল ভাবনা",conceptText:"ভাবনাকে স্বতন্ত্র অভিজ্ঞতায় রূপ দেওয়া।",
-      contactEyebrow:"আপনার কি কোনো গল্প আছে?",contactTitle:"চলুন তৈরি করি<br>অসাধারণ কিছু।",contactNote:"সহযোগিতা, সংগীত ও চলচ্চিত্র সংক্রান্ত যোগাযোগের জন্য।",footerLine:"স্বাধীন গল্প। দীর্ঘস্থায়ী ছাপ।",rights:"সর্বস্বত্ব সংরক্ষিত।"
+      contactEyebrow:"আপনার কি কোনো গল্প আছে?",contactTitle:"চলুন তৈরি করি<br>অসাধারণ কিছু।",contactNote:"সহযোগিতা, সংগীত ও চলচ্চিত্র সংক্রান্ত যোগাযোগের জন্য।",footerLine:"স্বাধীন গল্প। দীর্ঘস্থায়ী ছাপ।",socialMusic:"YouTube Music",socialOfficial:"YouTube Official",socialWhatsApp:"WhatsApp Channel",rights:"সর্বস্বত্ব সংরক্ষিত।"
     },
     hi: {
       skip:"मुख्य सामग्री पर जाएँ",navHome:"होम",navAbout:"परिचय",navFilms:"फ़िल्में",navMusic:"संगीत",navCreative:"रचनात्मक कार्य",navContact:"संपर्क",
@@ -25,7 +25,7 @@
       filmsKicker:"RED SCORPION FILMS",filmEyebrow:"फ़ीचर फ़िल्म • निर्माणाधीन",filmDescription:"एक रहस्यमयी महल। चौदह दीपक। जीवित और अदृश्य दुनिया के बीच उलझी एक प्रेम कहानी। हॉरर, रोमांस, कॉमेडी, रहस्य, साइंस फ़िक्शन और सस्पेंस से बनी एक हिंदी फ़ीचर फ़िल्म।",filmStatus:"वर्तमान में निर्माणाधीन",
       musicKicker:"RED SCORPION MUSIC",musicEyebrow:"मौलिक संगीत • रिलीज़ हो चुका",musicDescription:"एक भावपूर्ण गीत—उस आवाज़ के बारे में जो सब कुछ बदल जाने के बाद भी हमारे साथ रहती है। YouTube Music पर रिलीज़ हुआ ट्रैक सुनें।",listen:"YouTube Music पर सुनें",
       creativeKicker:"रचनात्मक दुनिया",creativeTitle:"फ्रेम के<br>पार।",creativeText:"कल्पना, तकनीक और निर्माण-कला के ज़रिए नई दृश्य भाषाओं की खोज।",visualWorlds:"दृश्य कहानी",visualText:"माहौल, दुनिया और सिनेमाई चित्र।",motion:"मोशन और वीडियो",motionText:"लघु फ़िल्में, संगीत वीडियो और नए प्रयोग।",concept:"रचनात्मक विचार",conceptText:"विचारों को विशिष्ट अनुभवों में ढालना।",
-      contactEyebrow:"क्या आपके पास कोई कहानी है?",contactTitle:"आइए कुछ<br>यादगार बनाएँ।",contactNote:"सहयोग, संगीत और फ़िल्म संबंधी पूछताछ के लिए।",footerLine:"स्वतंत्र कहानियाँ। स्थायी प्रभाव।",rights:"सर्वाधिकार सुरक्षित।"
+      contactEyebrow:"क्या आपके पास कोई कहानी है?",contactTitle:"आइए कुछ<br>यादगार बनाएँ।",contactNote:"सहयोग, संगीत और फ़िल्म संबंधी पूछताछ के लिए।",footerLine:"स्वतंत्र कहानियाँ। स्थायी प्रभाव।",socialMusic:"YouTube Music",socialOfficial:"YouTube Official",socialWhatsApp:"WhatsApp चैनल",rights:"सर्वाधिकार सुरक्षित।"
     }
   };
 
