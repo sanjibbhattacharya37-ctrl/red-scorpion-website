@@ -1,0 +1,8 @@
+{
+  "name": "redscorpionproductionhouse",
+  "deploy": {
+    "install": "echo 'No npm dependencies required for this static website'",
+    "build": "echo 'Static HTML site - no build step required'",
+    "output_directory": "."
+  }
+}
