@@ -4,106 +4,130 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090909">
-  <meta name="description" content="RED SCORPION — AI-powered creative production house. Films, music and AI visuals.">
-  <title>RED SCORPION | Creative Production House</title>
-  <link rel="icon" href="assets/red-scorpion-emblem.jpg">
+  <meta name="description" content="RED SCORPION PRODUCTION HOUSE — independent films, original music and cinematic creative visuals.">
+  <meta property="og:title" content="RED SCORPION | Production House">
+  <meta property="og:description" content="Stories that leave a mark. Films, music and cinematic creative visuals.">
+  <meta property="og:type" content="website">
+  <title>RED SCORPION | Production House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="RED SCORPION home">
-      <img src="assets/red-scorpion-emblem.jpg" alt="RED SCORPION scorpion emblem">
-      <span><b>RED <i>SCORPION</i></b><small>PRODUCTION HOUSE</small></span>
+      <img class="brand-logo" src="new-logo-framed.svg" alt="REDSCORPION PRODUCTION HOUSE">
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
-    <nav id="nav">
-      <a href="#home" data-en="Home" data-bn="হোম">Home</a>
-      <a href="#about" data-en="About" data-bn="আমাদের সম্পর্কে">About</a>
-      <a href="#films" data-en="Films" data-bn="চলচ্চিত্র">Films</a>
-      <a href="#music" data-en="Music" data-bn="সঙ্গীত">Music</a>
-      <a href="#visuals" data-en="AI Visuals" data-bn="এআই ভিজ্যুয়াল">AI Visuals</a>
-      <a href="#gallery" data-en="Gallery" data-bn="গ্যালারি">Gallery</a>
-      <a href="#contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#films" data-i18n="navFilms">Films</a>
+      <a href="#music" data-i18n="navMusic">Music</a>
+      <a href="#creative" data-i18n="navCreative">Creative</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
     </nav>
-    <button class="language" id="languageToggle" aria-label="Switch language">বাংলা</button>
+    <button class="language-toggle" id="languageToggle" type="button" aria-label="Change language">বাংলা</button>
   </header>
 
-  <main>
-    <section class="hero" id="home">
-      <img class="hero-banner" src="assets/red-scorpion-banner.jpg" alt="RED SCORPION — AI-powered creative production house">
-      <div class="hero-shade"></div>
-      <div class="hero-copy">
-        <p class="eyebrow" data-en="INDEPENDENT • CREATIVE • CINEMATIC" data-bn="স্বাধীন • সৃজনশীল • সিনেম্যাটিক">INDEPENDENT • CREATIVE • CINEMATIC</p>
-        <h1 data-en="Stories that leave a mark." data-bn="যে গল্প মনে দাগ কেটে যায়।">Stories that leave a mark.</h1>
-        <p data-en="Films. Music. AI-powered visuals." data-bn="চলচ্চিত্র। সঙ্গীত। এআই-চালিত ভিজ্যুয়াল।">Films. Music. AI-powered visuals.</p>
-        <a class="primary-btn" href="#films" data-en="Explore our work" data-bn="আমাদের কাজ দেখুন">Explore our work</a>
-      </div>
-      <div class="hero-bottom"><span>RED SCORPION</span><span>EST. 2026</span></div>
+  <main id="main">
+    <section class="hero hero-image" id="home" aria-label="RED SCORPION banner">
+      <img class="hero-banner" src="RED%20SCORPION.png" alt="RED SCORPION — Stories That Sting, Music That Stays.">
     </section>
 
-    <section class="intro section" id="about">
-      <p class="section-kicker" data-en="WHO WE ARE" data-bn="আমরা কারা">WHO WE ARE</p>
-      <h2 data-en="Ideas. Imagination. Impact." data-bn="ভাবনা। কল্পনা। প্রভাব।">Ideas. Imagination. Impact.</h2>
-      <p class="lead" data-en="RED SCORPION is an independent AI-powered creative production house focused on cinematic storytelling, original music and visual experiences." data-bn="RED SCORPION একটি স্বাধীন এআই-চালিত ক্রিয়েটিভ প্রোডাকশন হাউস। আমাদের কাজ সিনেম্যাটিক গল্প, মৌলিক সঙ্গীত এবং নতুন ধরনের ভিজ্যুয়াল অভিজ্ঞতা তৈরি করা।">RED SCORPION is an independent AI-powered creative production house focused on cinematic storytelling, original music and visual experiences.</p>
-    </section>
-
-    <section class="work section" id="films">
-      <div class="section-head">
-        <div><p class="section-kicker" data-en="FEATURED PROJECT" data-bn="বিশেষ প্রজেক্ট">FEATURED PROJECT</p>
-        <h2 data-en="Films" data-bn="চলচ্চিত্র">Films</h2></div>
-        <span class="red-line"></span>
-      </div>
-      <article class="project-card film-card">
-        <div class="project-art"><span class="art-label">COMING SOON</span><div class="art-title">चौदह<br>दीयों के<br><em>भूत</em></div></div>
-        <div class="project-info">
-          <p class="section-kicker">UPCOMING FEATURE FILM</p>
-          <h3>চৌদ্দ দীওঁ কে ভূত</h3>
-          <p data-en="A supernatural mystery woven with horror, romance, comedy, science fiction and suspense." data-bn="হরর, রোমান্স, কমেডি, সায়েন্স ফিকশন ও সাসপেন্সে বোনা এক অতিপ্রাকৃত রহস্য।">A supernatural mystery woven with horror, romance, comedy, science fiction and suspense.</p>
-          <span class="tag">HORROR • ROMANCE • MYSTERY</span>
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker"><span>01</span><i></i><span data-i18n="aboutKicker">THE HOUSE</span></div>
+      <div class="intro-grid">
+        <h2 data-i18n="aboutTitle">Ideas become<br><em>experiences.</em></h2>
+        <div class="intro-copy">
+          <p data-i18n="aboutText">RED SCORPION is an independent creative production house bringing together storytelling, original music and visual imagination. We build memorable worlds with a distinctly cinematic spirit.</p>
+          <p class="gold-note" data-i18n="aboutNote">One vision. Many ways to tell a story.</p>
         </div>
-      </article>
+      </div>
     </section>
 
-    <section class="music section" id="music">
-      <div class="section-head">
-        <div><p class="section-kicker" data-en="SOUND & EMOTION" data-bn="সুর ও অনুভূতি">SOUND & EMOTION</p>
-        <h2 data-en="Music" data-bn="সঙ্গীত">Music</h2></div>
-        <span class="red-line"></span>
-      </div>
-      <article class="music-card">
-        <div class="music-disc"><span>RS</span></div>
-        <div><p class="section-kicker">RED SCORPION MUSIC</p><h3>KOUN PUKARE</h3>
-          <p data-en="An original Hindi song. Listen and discover the story behind the music." data-bn="একটি মৌলিক হিন্দি গান। শুনুন, আর সঙ্গীতের পেছনের গল্পটি আবিষ্কার করুন।">An original Hindi song. Listen and discover the story behind the music.</p>
-          <span class="tag">ORIGINAL MUSIC</span>
+    <section class="feature-section section-wrap" id="films">
+      <div class="section-kicker"><span>02</span><i></i><span data-i18n="filmsKicker">RED SCORPION FILMS</span></div>
+      <div class="film-feature">
+        <div class="film-art" role="img" aria-label="Atmospheric artwork for Choudah Dion Ke Bhoot">
+          <div class="moon"></div><div class="fort-silhouette"></div>
+          <div class="film-art-title"><small>AN ORIGINAL FEATURE FILM</small><strong>चौदह<br>दीयों के भूत</strong><span>THE LEGEND RETURNS</span></div>
+          <span class="art-stamp">RS FILMS</span>
         </div>
-      </article>
-    </section>
-
-    <section class="visuals section" id="visuals">
-      <p class="section-kicker" data-en="IMAGINATION, REIMAGINED" data-bn="কল্পনার নতুন রূপ">IMAGINATION, REIMAGINED</p>
-      <h2 data-en="AI Visuals & Creative Production" data-bn="এআই ভিজ্যুয়াল ও ক্রিয়েটিভ প্রোডাকশন">AI Visuals & Creative Production</h2>
-      <p class="lead" data-en="Exploring the meeting point of storytelling, technology and visual art." data-bn="গল্প, প্রযুক্তি এবং ভিজ্যুয়াল আর্টের মিলনস্থলকে নতুনভাবে আবিষ্কার।">Exploring the meeting point of storytelling, technology and visual art.</p>
-    </section>
-
-    <section class="gallery section" id="gallery">
-      <div class="section-head"><div><p class="section-kicker" data-en="BEHIND THE CREATION" data-bn="সৃষ্টির নেপথ্যে">BEHIND THE CREATION</p><h2 data-en="Gallery" data-bn="গ্যালারি">Gallery</h2></div><span class="red-line"></span></div>
-      <div class="gallery-grid">
-        <img src="assets/red-scorpion-emblem.jpg" alt="RED SCORPION emblem">
-        <img src="assets/red-scorpion-banner.jpg" alt="RED SCORPION brand banner">
-        <div class="gallery-placeholder"><span>MORE<br>COMING<br>SOON</span></div>
+        <div class="film-info">
+          <p class="eyebrow" data-i18n="filmEyebrow">FEATURE FILM • IN PRODUCTION</p>
+          <h2>চৌদ্দ দীওঁ<br><em>কে ভূত</em></h2>
+          <p class="film-credit">REDSCORPION PRODUCTION HOUSE PRESENT</p>
+          <p data-i18n="filmDescription">A mysterious palace. Fourteen lamps. A love story caught between the living and the unseen. An atmospheric Hindi feature blending horror, romance, comedy, mystery, science fiction and suspense.</p>
+          <div class="tag-row"><span>HORROR</span><span>ROMANCE</span><span>MYSTERY</span><span>SUSPENSE</span></div>
+          <p class="status" data-i18n="filmStatus">Currently in production</p>
+        </div>
       </div>
     </section>
 
-    <section class="contact section" id="contact">
-      <p class="section-kicker" data-en="LET'S CREATE SOMETHING" data-bn="চলুন, নতুন কিছু তৈরি করি">LET'S CREATE SOMETHING</p>
-      <h2 data-en="Have a story to tell?" data-bn="আপনার কি কোনো গল্প আছে?">Have a story to tell?</h2>
-      <p data-en="For collaborations, creative projects and business enquiries, get in touch." data-bn="কোলাবরেশন, ক্রিয়েটিভ প্রজেক্ট এবং ব্যবসায়িক যোগাযোগের জন্য আমাদের সঙ্গে যোগাযোগ করুন।">For collaborations, creative projects and business enquiries, get in touch.</p>
-      <a class="primary-btn" href="mailto:hello@redscorpion.example" data-en="Contact RED SCORPION" data-bn="RED SCORPION-এ যোগাযোগ করুন">Contact RED SCORPION</a>
-      <small class="note" data-en="Replace this demo email address with your official email before publishing." data-bn="প্রকাশের আগে এই ডেমো ইমেল ঠিকানার বদলে আপনার অফিসিয়াল ইমেল বসাতে হবে।">Replace this demo email address with your official email before publishing.</small>
+    <section class="music-section section-wrap" id="music">
+      <div class="section-kicker"><span>03</span><i></i><span data-i18n="musicKicker">RED SCORPION MUSIC</span></div>
+      <div class="music-intro">
+        <div><p class="eyebrow" data-i18n="musicEyebrow">ORIGINAL MUSIC • OUT NOW</p><h2 data-i18n="musicHeading">Every song<br><em>has a story.</em></h2></div>
+        <p data-i18n="musicDescription">Listen to original releases from RED SCORPION MUSIC. Choose a track and watch the official music video on YouTube.</p>
+      </div>
+      <div class="release-grid">
+        <a class="release-card release-featured" href="https://youtu.be/kvfrY-vryKc" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/kvfrY-vryKc/hqdefault.jpg" alt="AI Khuda music video artwork" loading="lazy">
+          <span class="release-number">01 / FEATURED RELEASE</span><span class="release-play" aria-hidden="true">▶</span>
+          <span class="release-meta"><strong>AI KHUDA</strong><small data-i18n="watchVideo">WATCH MUSIC VIDEO</small></span>
+        </a>
+        <a class="release-card" href="https://youtu.be/C-JpREFuN58" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/C-JpREFuN58/hqdefault.jpg" alt="Tiger music video thumbnail" loading="lazy">
+          <span class="release-number">02 / RED SCORPION MUSIC</span><span class="release-play" aria-hidden="true">▶</span>
+          <span class="release-meta"><strong>TIGER</strong><small data-i18n="watchVideo">WATCH MUSIC VIDEO</small></span>
+        </a>
+        <a class="release-card" href="https://youtu.be/Bv7LdntprU8" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/Bv7LdntprU8/hqdefault.jpg" alt="Jeene Ki Ek Wajah music video thumbnail" loading="lazy">
+          <span class="release-number">03 / RED SCORPION MUSIC</span><span class="release-play" aria-hidden="true">▶</span>
+          <span class="release-meta"><strong>JEENE KI EK WAJAH</strong><small data-i18n="watchVideo">WATCH MUSIC VIDEO</small></span>
+        </a>
+        <a class="release-card" href="https://youtu.be/NxWwXcZ1iTQ" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/NxWwXcZ1iTQ/hqdefault.jpg" alt="Koun Pukare music video thumbnail" loading="lazy">
+          <span class="release-number">04 / RED SCORPION MUSIC</span><span class="release-play" aria-hidden="true">▶</span>
+          <span class="release-meta"><strong>KOUN PUKARE</strong><small data-i18n="watchVideo">WATCH MUSIC VIDEO</small></span>
+        </a>
+      </div>
+      <a class="music-channel-link" href="https://www.youtube.com/@RedScorpionMusic" target="_blank" rel="noopener noreferrer"><span data-i18n="visitMusicChannel">VISIT RED SCORPION MUSIC CHANNEL</span><b>↗</b></a>
+    </section>
+
+    <section class="creative-section section-wrap" id="creative">
+      <div class="section-kicker"><span>04</span><i></i><span data-i18n="creativeKicker">THE CREATIVE SPACE</span></div>
+      <div class="creative-heading"><h2 data-i18n="creativeTitle">Beyond the<br><em>frame.</em></h2><p data-i18n="creativeText">Exploring new visual languages through imagination, technology and the art of making.</p></div>
+      <div class="creative-cards">
+        <article class="creative-card card-film"><span>01 / VISUAL WORLDS</span><h3 data-i18n="visualWorlds">Visual storytelling</h3><p data-i18n="visualText">Atmosphere, worlds and cinematic imagery.</p></article>
+        <article class="creative-card card-motion"><span>02 / MOTION</span><h3 data-i18n="motion">Motion & video</h3><p data-i18n="motionText">Short-form films, music visuals and experiments.</p></article>
+        <article class="creative-card card-concept"><span>03 / CONCEPT</span><h3 data-i18n="concept">Creative concepts</h3><p data-i18n="conceptText">Ideas shaped into distinctive experiences.</p></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <p class="eyebrow" data-i18n="contactEyebrow">HAVE A STORY TO TELL?</p>
+        <h2 data-i18n="contactTitle">Let's create<br><em>something unforgettable.</em></h2>
+        <a class="contact-email" href="mailto:readscirpionn@gmail.com">readscirpionn@gmail.com <span>↗</span></a>
+        <p class="contact-note" data-i18n="contactNote">For collaborations, music and film enquiries.</p>
+      </div>
     </section>
   </main>
 
-  <footer><div class="footer-brand">RED <span>SCORPION</span></div><p>AI-POWERED CREATIVE PRODUCTION HOUSE</p><small>© 2026 RED SCORPION. ALL RIGHTS RESERVED.</small></footer>
-  <script src="script.js"></script>
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">RED SCORPION<span>PRODUCTION HOUSE</span></a>
+    <p data-i18n="footerLine">Independent stories. Lasting impressions.</p>
+    <div class="social-links" aria-label="Social media">
+      <a href="https://www.youtube.com/@RedScorpionMusic" target="_blank" rel="noopener noreferrer" data-i18n="socialMusic">YouTube Music</a>
+      <a href="https://www.youtube.com/@RedScorpionOfficial" target="_blank" rel="noopener noreferrer" data-i18n="socialOfficial">YouTube Official</a>
+      <a href="https://whatsapp.com/channel/0029VaBA9w5JkK76GnOMvr3L" target="_blank" rel="noopener noreferrer" data-i18n="socialWhatsApp">WhatsApp Channel</a>
+    </div>
+    <small>© <span id="year"></span> RED SCORPION. <span data-i18n="rights">ALL RIGHTS RESERVED.</span></small>
+  </footer>
 </body>
 </html>
